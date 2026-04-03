@@ -1,16 +1,77 @@
-# React + Vite
+# 💸 Expense Tracker (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple expense tracker built with ReactJS that allows users to add and view their expenses.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add expenses with:
 
-## React Compiler
+  * Name
+  * Amount
+  * Category
+* Display a list of all added expenses
+* Automatically clears the form after submission
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+* ReactJS
+* useState Hook
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```
+src/
+ ├── App.jsx
+ ├── components/
+ │    └── Expense.jsx
+ └── index.js
+```
+
+## ⚙️ How It Works
+
+* The app uses **useState** to manage:
+
+  * Form input values
+  * List of expenses
+* When the form is submitted:
+
+  1. The expense is added to the list
+  2. The form resets to empty fields
+  3. The new expense appears below the form
+
+## ▶️ Getting Started
+
+1. Clone the repository:
+
+```
+git clone https://github.com/sengabojr/bridge_.git
+```
+
+2. Navigate into the project:
+
+```
+cd expense-tracker
+```
+
+3. Install dependencies:
+
+```
+npm install
+```
+
+4. Start the development server:
+
+```
+npm run dev
+```
+
+## 📌 Future Improvements
+
+* Add delete functionality
+* Add edit functionality
+* Calculate total expenses
+* Store data in local storage
+
+## 👨‍💻 Author
+
+Built by Sengabo Jr.
