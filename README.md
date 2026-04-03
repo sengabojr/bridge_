@@ -50,7 +50,7 @@ git clone https://github.com/sengabojr/bridge_.git
 2. Navigate into the project:
 
 ```
-cd expense-tracker
+cd bridge_
 ```
 
 3. Install dependencies:
